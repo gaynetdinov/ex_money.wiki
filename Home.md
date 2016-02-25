@@ -1,3 +1,6 @@
 Welcome to the ex_money wiki!
 
-[Heroku](Heroku)
+Deployment instructions
+
+* [Heroku](Heroku)
+* VPS
