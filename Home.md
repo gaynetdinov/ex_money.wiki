@@ -3,8 +3,8 @@
 To start using `ExMoney` you will need to create a Saltedge account and to deploy `ExMoney` to your server(VPS or Heroku).
 
 1. Go to [saltedge.com](https://www.saltedge.com/clients/sign_up) and register a new account.
-2. Generate a pair of RSA keys according to [instructions](https://docs.saltedge.com/guides/signature/), public key should be pasted on [Profile page](https://www.saltedge.com/clients/security/edit) and private key should be located in `lib/saltedge_private.pem`. 
-3. [Run ExMoney locally](Run-ExMoney-locally)
+2. Generate a pair of RSA keys according to [instructions](https://docs.saltedge.com/guides/signature/), public key should be filled in on [Profile page](https://www.saltedge.com/clients/security/edit) and private key should be stored as `lib/saltedge_private.pem`. 
+3. Make sure that you can [Run ExMoney locally](Run-ExMoney-locally)
 4. To make sure that you've set all credentials and RSA keys correctly, run the following command in console(`iex -S mix`):  
 `iex(5)> ExMoney.Saltedge.Client.request(:get, "countries")`  
 You should get a list of country codes.
@@ -26,3 +26,5 @@ Provide valid Callback URLs. Their purpose is described in the Callbacks section
 Contact us using the Contact form with an upgrade request or send us an e-mail at support@saltedge.com.
 We will examine your application and upgrade it to the Test status as soon as possible.
 ```
+
+Once you account is set to Test, you can go to your-ex-money-address.com/settings/logins and click `New`. The link will redirect you to Saltedge Connect page where you can enter your bank account credentials. Saltedge will contact your bank and fetch bank transactions for you, once it's done, Saltedge will send a callback to `success` callback, so `ExMoney` will sync transactions. 
