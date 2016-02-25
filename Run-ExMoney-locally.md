@@ -4,5 +4,13 @@ How to setup ExMoney to run it locally
 * Install [elixir](http://elixir-lang.org/install.html)
 * Go to `ex_money` folder and run `mix deps.get` to install all dependencies.
 * Run `mix ecto.migrate`
+* Create `config/dev.secret.exs` with the following content:
+```
+use Mix.Config
+
+config :ex_money,
+  saltedge_client_id: "your client id",
+  saltedge_service_secret: "your service secret"
+```
 * Run `mix phoenix.server`
 * Open `localhost:4000` for desktop version or `localhost:4000/m` for mobile version.
