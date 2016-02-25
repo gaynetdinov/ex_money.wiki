@@ -27,4 +27,4 @@ Contact us using the Contact form with an upgrade request or send us an e-mail a
 We will examine your application and upgrade it to the Test status as soon as possible.
 ```
 
-Once you account is set to Test, you can go to your-ex-money-address.com/settings/logins and click `New`. The link will redirect you to Saltedge Connect page where you can enter your bank account credentials. Saltedge will contact your bank and fetch bank transactions for you, once it's done, Saltedge will send a callback to `success` callback, so `ExMoney` will sync transactions. 
+Once you account is set to Test, you can go to your-ex-money-address.com/settings/logins and click `New`. The link will redirect you to Saltedge Connect page where you can enter your bank account credentials. Saltedge will contact your bank and fetch bank transactions for you, once it's done, Saltedge will send a callback to `success` endpoint and redirect you back to your `ExMoney` address and you should see synced transactions.
