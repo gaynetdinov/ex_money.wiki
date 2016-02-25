@@ -25,5 +25,6 @@ heroku run iex -S mix
 iex(1)> ExMoney.User.create_changeset(%ExMoney.User{}, %{name: "your name", email: "your email", password: "your password"}) |> ExMoney.Repo.insert!
 ```
 * Restart an app: `heroku restart -a [your app name]`
+* Go to [your-app-name].herokuapp.com
 
 
