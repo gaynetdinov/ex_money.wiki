@@ -10,12 +10,12 @@ To start using `ExMoney` you will need to create a Saltedge account and to deplo
 You should get a list of country codes.
 5. Deploy `ExMoney`. Instructions provided for [Heroku](Heroku) and VPS(TODO).
 6. Once `ExMoney` is deployed, provide callback urls on [callbacks page](https://www.saltedge.com/clients/callbacks/edit).   
-Callbacks look like the following: 
-your-app-url/callbacks/success
-your-app-url/callbacks/failure
-your-app-url/callbacks/notify
-your-app-url/callbacks/destroy
-your-app-url/callbacks/interactive
+Callbacks look like the following:   
+your-app-url/callbacks/success  
+your-app-url/callbacks/failure  
+your-app-url/callbacks/notify  
+your-app-url/callbacks/destroy  
+your-app-url/callbacks/interactive  
 
 7. Ask Saltedge to upgrade your account to 'Test'
 ```
@@ -27,4 +27,4 @@ Contact us using the Contact form with an upgrade request or send us an e-mail a
 We will examine your application and upgrade it to the Test status as soon as possible.
 ```
 
-Once you account is set to Test, you can go to your-ex-money-address.com/settings/logins and click `New`. The link will redirect you to Saltedge Connect page where you can enter your bank account credentials. Saltedge will contact your bank and fetch bank transactions for you, once it's done, Saltedge will send a callback to `success` endpoint and redirect you back to your `ExMoney` address and you should see synced transactions.
+Once your account is set to Test, you can go to your-ex-money-address.com/settings/logins and click `New`. The link will redirect you to Saltedge Connect page where you can enter your bank account credentials. Saltedge will contact your bank and fetch bank transactions for you, once it's done, Saltedge will send a callback to `success` endpoint and redirect you back to your `ExMoney` address and you should see synced transactions.
