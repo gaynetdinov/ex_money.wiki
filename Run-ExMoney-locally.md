@@ -12,5 +12,6 @@ config :ex_money,
   saltedge_client_id: "your client id",
   saltedge_service_secret: "your service secret"
 ```
+* Generate RSA keys according to [instruction](https://docs.saltedge.com/guides/signature/) and put private key to `lib/saltedge_private.pem`
 * Run `mix phoenix.server`
 * Open `localhost:4000` for desktop version or `localhost:4000/m` for mobile version.
