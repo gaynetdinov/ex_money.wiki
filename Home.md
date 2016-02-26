@@ -11,11 +11,11 @@ You should get a list of country codes.
 5. Deploy `ExMoney`. Instructions provided for [Heroku](Heroku) and VPS(TODO).
 6. Once `ExMoney` is deployed, provide callback urls on [callbacks page](https://www.saltedge.com/clients/callbacks/edit).   
 Callbacks look like the following:   
-your-app-url/callbacks/success  
-your-app-url/callbacks/failure  
-your-app-url/callbacks/notify  
-your-app-url/callbacks/destroy  
-your-app-url/callbacks/interactive  
+http**s**://your-app-url/callbacks/success  
+http**s**://your-app-url/callbacks/failure  
+http**s**://your-app-url/callbacks/notify  
+http**s**://your-app-url/callbacks/destroy  
+http**s**://your-app-url/callbacks/interactive  
 
 7. Ask Saltedge to upgrade your account to 'Test'
 ```
