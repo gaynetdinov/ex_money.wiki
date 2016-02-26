@@ -17,4 +17,3 @@ iex(1)> ExMoney.User.create_changeset(%ExMoney.User{}, %{name: "your name", emai
 ```
 * Run `mix phoenix.server`
 * Open `localhost:4000` for desktop version or `localhost:4000/m` for mobile version.
-* Go to `http://localhost:4000/settings/user` and fill in `Customer ID` from [Saltedge Customer page](https://www.saltedge.com/clients/customers)
