@@ -16,8 +16,8 @@ How to deploy ExMoney to Heroku.
 key=$(cat saltedge_private.pem)
 heroku config:set SALTEDGE_KEY="$key"
 ```
+* Set HOME_URL: `heroku config:set HOME_URL="your-heroku-url"`. Please note that URL should not contain http(s) prefix. For example: `heroku config:set HOME_URL="my-ex-money-app.herokuapp.com"`
 * Deploy! `git push heroku heroku:master`
 * Run migrations: `heroku run mix ecto.migrate`
 * Restart an app: `heroku restart -a [your app name]`
 * Go to [your-app-name].herokuapp.com/settings/user and fill in `Customer ID` field with value from [customers page](https://www.saltedge.com/clients/customers)
-
