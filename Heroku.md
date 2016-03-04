@@ -17,6 +17,7 @@ key=$(cat saltedge_private.pem)
 heroku config:set SALTEDGE_KEY="$key"
 ```
 * Set HOME_URL: `heroku config:set HOME_URL="your-heroku-url"`. Please note that URL should not contain http(s) prefix. For example: `heroku config:set HOME_URL="my-ex-money-app.herokuapp.com"`
+* Set timezone for your heroku server, for example `heroku config:add TZ="Europe/Berlin"`
 * Deploy! `git push heroku heroku:master`
 * Run migrations: `heroku run mix ecto.migrate`
 * Restart an app: `heroku restart -a [your app name]`
