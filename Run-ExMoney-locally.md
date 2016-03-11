@@ -9,6 +9,11 @@ Grab you CLIENT_ID and SERVICE_SECRET on [Profile page](https://www.saltedge.com
 * Run `mix ecto.migrate`
 * Generate RSA keys according to [instruction](https://docs.saltedge.com/guides/signature/) and put private key to `lib/saltedge_private.pem`
 * Install `nodejs` version `5.0.0`
+* Install nodejs dependencies and brunch
+```
+npm install
+npm install -g brunch
+```
 * Create a user
 ```
 iex -S mix
