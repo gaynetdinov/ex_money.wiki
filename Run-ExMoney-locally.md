@@ -15,4 +15,5 @@ npm install
 npm install -g brunch
 ```
 * Run `mix phoenix.server`
+* During the first run ExMoney will ask you to create a first user
 * Open `localhost:4000` for desktop version or `localhost:4000/m` for mobile version
