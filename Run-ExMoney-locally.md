@@ -14,11 +14,5 @@ Grab you CLIENT_ID and SERVICE_SECRET on [Profile page](https://www.saltedge.com
 npm install
 npm install -g brunch
 ```
-* Create a user
-```
-iex -S mix
-
-iex(1)> ExMoney.User.create_changeset(%ExMoney.User{}, %{name: "your name", email: "your email", password: "your password"}) |> ExMoney.Repo.insert!
-```
 * Run `mix phoenix.server`
 * Open `localhost:4000` for desktop version or `localhost:4000/m` for mobile version
