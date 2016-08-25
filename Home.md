@@ -3,12 +3,12 @@
 To start using `ExMoney` you will need to create a Saltedge account and to deploy `ExMoney` to your server(VPS or Heroku).
 
 1. Go to [saltedge.com](https://www.saltedge.com/clients/sign_up) and register a new account.
-2. Generate a pair of RSA keys according to [instructions](https://docs.saltedge.com/guides/signature/), public key should be filled in on [Profile page](https://www.saltedge.com/clients/security/edit) and private key should be stored as `lib/saltedge_private.pem`. 
+2. Generate a pair of RSA keys according to [instructions](https://docs.saltedge.com/guides/signature/), public key should be filled in on [Profile page](https://www.saltedge.com/clients/security/edit). 
 3. Make sure that you can [Run ExMoney locally](Run-ExMoney-locally)
 4. To make sure that you've set all credentials and RSA keys correctly, run the following command in console(`iex -S mix`):  
 `iex(5)> ExMoney.Saltedge.Client.request(:get, "countries")`  
 You should get a list of country codes.
-5. Deploy `ExMoney`. Instructions provided for [Heroku](Heroku) and VPS(TODO).
+5. Deploy `ExMoney`. Instructions provided for [Heroku](Heroku).
 6. Once `ExMoney` is deployed, provide callback urls on [callbacks page](https://www.saltedge.com/clients/callbacks/edit).   
 Callbacks look like the following:   
 http**s**://your-app-url/callbacks/success  
