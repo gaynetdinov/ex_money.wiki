@@ -2,7 +2,6 @@ How to deploy ExMoney to Heroku.
 
 * Go to [heroku.com](https://heroku.com) and create a new app.
 * Follow Heroku's instructions and install a [toolbelt](https://toolbelt.heroku.com/).
-* On your machine clone `ExMoney` repository, go to the cloned `ex_money` directory and switch to `heroku` branch: `git checkout heroku`. Currently `master` branch is not Heroku compatible. 
 * Login to Heroku using `heroku login` command.
 * Setup remote: `heroku git:remote -a [your-app-name-on-heroku]`
 * Set Elixir toolbelt for Heroku 
