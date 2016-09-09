@@ -51,7 +51,7 @@ heroku config:add TZ="Europe/Berlin"
 heroku addons:create scheduler
 heroku addons:open scheduler
 ``` 
-Enter a command `elixir lib/scripts/wakeup.exs` which should be running Daily. The tricky part is to determine the time. ExMoney sends workers to idle at midnight according to your local timezone(which you've set on previous step). Heroku's scheduler provides only UTC timezone, so you need to calculate the difference and set time accordingly. The time should be 07:30 in your local timezone, so ExMoney should sleep during 00:00 - 07:30 in your local timezone. According to Heroku's free plan limitations, an application should sleep for 6 hours per 24h.
+Enter a command `elixir lib/scripts/wakeup.exs` which should be running Daily. The tricky part is to determine the time. Heroku's scheduler provides only UTC timezone, so you need to calculate the difference between your timezone (which you set above) and UTC in order to set a proper time when ex_money should wake up. Please note, that ex_money should have 6-7 hours of sleep every day.
 
 * Deploy! `git push heroku master`
 * Run migrations: `heroku run mix ecto.migrate`
