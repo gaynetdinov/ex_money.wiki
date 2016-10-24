@@ -56,4 +56,4 @@ Enter a command `elixir lib/scripts/wakeup.exs` which should be running Daily. T
 * Deploy! `git push heroku master`
 * Run migrations: `heroku run mix ecto.migrate`
 * Restart an app: `heroku restart -a [your app name]`
-* Go to [your-app-name].herokuapp.com/settings/user and fill in `Customer ID` field with value from [customers page](https://www.saltedge.com/clients/customers)
+* Go to [your-app-name].herokuapp.com/settings/user and fill in `Customer ID` field with value from [customers page](https://www.saltedge.com/clients/customers). **Important**: look in `ID` field, not in `CUSTOMER ID` field. The value you fill into `Customer ID` should be a number.
